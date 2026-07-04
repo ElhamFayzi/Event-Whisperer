@@ -62,7 +62,7 @@ You tell it where you are and what you like; it tells you which events are worth
 
    ```bash
    git clone <repository-url>
-   cd week2project-pairedprogramming
+   cd Event-Whisperer
    ```
 
 2. **(Optional) Create and activate a virtual environment (to avoid installing packages on global Python environment)**
